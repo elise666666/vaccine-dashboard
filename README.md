@@ -1,6 +1,14 @@
 # vaccine-dashboard
-# V3「方案D」双主题看板 — 中文运行说明
-
+# V3「方案D」双主题看板 — 运行说明
+- 看板入口：https://elise666666.github.io/vaccine-dashboard/index.html
+- 🌙 深色中文版（推荐先看）
+- https://elise666666.github.io/vaccine-dashboard/v3_D_dark_zh.html
+- ☀️ 浅色中文版
+- https://elise666666.github.io/vaccine-dashboard/v3_D_light_zh.html
+- 🌙 深色英文版
+- https://elise666666.github.io/vaccine-dashboard/v3_D_dark_en.html
+- ☀️ 浅色英文版
+- https://elise666666.github.io/vaccine-dashboard/v3_D_light_en.html
 这是四份**单文件离线 HTML**：
 - `v3_D_dark_zh.html`：深色科研展示 / 纯中文界面
 - `v3_D_dark_en.html`：深色科研展示 / 纯英文界面
